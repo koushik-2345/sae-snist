@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAE INDIA SNIST | Innovating Engineering Together</title>
+    <link rel="icon" type="image/x-icon" href="https://huggingface.co/spaces/Sreenidhi12/sae-india-snist/resolve/main/images/mechanizers_20250912_194730_0000.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #e5e7eb;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e1e1e 0%, #0a0a0a 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .metallic-border {
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .metallic-bg {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+        
+        .club-primary {
+            color: #3b82f6;
+        }
+        
+        .club-primary-bg {
+            background-color: #3b82f6;
+        }
+        
+        .club-secondary {
+            color: #10b981;
+        }
+        
+        .club-secondary-bg {
+            background-color: #10b981;
+        }
+        
+        .title-font {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .hovered-element {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hovered-element:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .glow-on-hover {
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .glow-on-hover:hover {
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 3px;
+            bottom: -8px;
+            left: 25%;
+            background: linear-gradient(90deg, #3b82f6, #10b981);
+            border-radius: 3px;
+        }
+        
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            left: -40px;
+            top: 0;
+            background: #3b82f6;
+            border: 3px solid #0a0a0a;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            width: 3px;
+            height: 100%;
+            left: -30px;
+            top: 0;
+            background: rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black bg-opacity-90 backdrop-filter backdrop-blur-sm border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <img class="h-12 glow-on-hover" src="https://huggingface.co/spaces/Sreenidhi12/sae-india-snist/resolve/main/images/mechanizers_20250912_194730_0000.png" alt="SAE INDIA SNIST Logo">
+                    </div>
+                    <div class="hidden md:block">
+                        <div class="ml-10 flex items-baseline space-x-4">
+                            <a href="#" class="px-4 py-2 rounded-md text-sm font-medium text-white bg-gray-900 hover:bg-gray-800 transition duration-300 flex items-center">
+                                <i data-feather="home" class="mr-2 w-4 h-4"></i> Home
+                            </a>
+                            <a href="#about" class="px-4 py-2 rounded-md text-sm font-medium text-gray-300 hover:text-white hover:bg-gray-800 transition duration-300 flex items-center">
+                                <i data-feather="info" class="mr-2 w-4 h-4"></i> About
+                            </a>
+                            <a href="#works" class="px-4 py-2 rounded-md text-sm font-medium text-gray-300 hover:text-white hover:bg-gray-800 transition duration-300 flex items-center">
+                                <i data-feather="briefcase" class="mr-2 w-4 h-4"></i> Works
+                            </a>
+                            <a href="#support" class="px-4 py-2 rounded-md text-sm font-medium text-gray-300 hover:text-white hover:bg-gray-800 transition duration-300 flex items-center">
+                                <i data-feather="heart" class="mr-2 w-4 h-4"></i> Support
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-4 flex items-center md:ml-6 space-x-4">
+                        <a href="https://www.instagram.com/mechanizersautocorp_mac?igsh=MTFtZm1leHl2eHNwdA==" target="_blank" class="p-2 rounded-full text-gray-400 hover:text-pink-500 hover:bg-gray-800 transition duration-300">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/@mechanizersautocorp_mac1144?feature=shared" target="_blank" class="p-2 rounded-full text-gray-400 hover:text-red-500 hover:bg-gray-800 transition duration-300">
+                            <i data-feather="youtube"></i>
+                        </a>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfMjw0Db_3Y1A9EmHwLjBmGL2DDhjIgOtR_8lLbHFqpvYB1TA/viewform" target="_blank" class="px-4 py-2 rounded-md text-sm font-medium text-white club-primary-bg hover:bg-blue-600 transition duration-300 flex items-center">
+                            <i data-feather="user-plus" class="mr-2 w-4 h-4"></i> Join
+                            </a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-gray-900 flex items-center">
+                    <i data-feather="home" class="mr-2 w-4 h-4"></i> Home
+                </a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 flex items-center">
+                    <i data-feather="info" class="mr-2 w-4 h-4"></i> About
+                </a>
+                <a href="#works" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 flex items-center">
+                    <i data-feather="briefcase" class="mr-2 w-4 h-4"></i> Works
+                </a>
+                <a href="#support" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 flex items-center">
+                    <i data-feather="heart" class="mr-2 w-4 h-4"></i> Support
+                </a>
+                <div class="pt-4 border-t border-gray-800 flex justify-center space-x-4">
+                    <a href="https://www.instagram.com/mechanizersautocorp_mac?igsh=MTFtZm1leHl2eHNwdA==" target="_blank" class="p-2 rounded-full text-gray-400 hover:text-pink-500 hover:bg-gray-800 transition duration-300">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="https://youtube.com/@mechanizersautocorp_mac1144?feature=shared" target="_blank" class="p-2 rounded-full text-gray-400 hover:text-red-500 hover:bg-gray-800 transition duration-300">
+                        <i data-feather="youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="vanta-globe" class="min-h-screen flex items-center justify-center hero-gradient pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center" data-aos="fade-up">
+            <div class="flex justify-center mb-8">
+                <img class="h-32 hovered-element" src="https://huggingface.co/spaces/Sreenidhi12/sae-india-snist/resolve/main/images/mechanizers_20250912_194730_0000.png" alt="SAE INDIA SNIST Logo">
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-white mb-4 title-font">
+                SAE INDIA <span class="club-primary">SNIST</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8">Innovating Engineering Together</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfMjw0Db_3Y1A9EmHwLjBmGL2DDhjIgOtR_8lLbHFqpvYB1TA/viewform" target="_blank" class="px-8 py-3 rounded-md text-sm font-medium text-white club-primary-bg hover:bg-blue-600 transition duration-300 flex items-center justify-center">
+                    <i data-feather="user-plus" class="mr-2 w-4 h-4"></i> Join the Club
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-extrabbold text-white sm:text-4xl section-title">
+                    About <span class="club-primary">Us</span>
+                </h2>
+                <p class="mt-6 max-w-2xl text-xl text-gray-400 mx-auto">
+                    Where engineering meets innovation and passion
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold text-white">Our Story</h3>
+                    <p class="text-gray-400">
+                        Founded in 2012, SAE INDIA SNIST Collegiate Club is one of the most dynamic student organizations at Sreenidhi Institute of Science & Technology. We bridge the gap between classroom learning and real-world engineering challenges through hands-on projects, workshops, and competitions.
+                    </p>
+                    <p class="text-gray-400">
+                        Guided by our motto <span class="italic text-white">"We Dream, We Believe, We Achieve"</span>, we empower students to explore the frontiers of mobility engineering. Our flagship event, Mechprix, has become a hallmark of innovation at SNIST.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mt-6">
+                        <div class="bg-gray-800 p-4 rounded-lg">
+                            <div class="text-3xl font-bold text-white mb-2">50+</div>
+                            <div class="text-gray-400 text-sm">Projects Completed</div>
+                        </div>
+                        <div class="bg-gray-800 p-4 rounded-lg">
+                            <div class="text-3xl font-bold text-white mb-2">10+</div>
+                            <div class="text-gray-400 text-sm">National Awards</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-xl" data-aos="fade-left">
+                    <img src="https://huggingface.co/spaces/Sreenidhi12/sae-india-snist/resolve/main/images/SAE Baja.jpg" alt="Student Activities" class="w-full h-auto hovered-element">
+                </div>
+            </div>
+            
+            <div class="mt-20" data-aos="fade-up">
+                <h3 class="text-2xl font-bold text-white mb-6 text-center">Our Core Values</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-gray-800 p-6 rounded-xl card-hover metallic-border">
+                        <div class="text-blue-400 mb-4">
+                            <i data-feather="zap" class="w-10 h-10"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Innovation</h4>
+                        <p class="text-gray-400">Pushing boundaries with creative engineering solutions that address real-world challenges.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-xl card-hover metallic-border">
+                        <div class="text-green-400 mb-4">
+                            <i data-feather="users" class="w-10 h-10"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Collaboration</h4>
+                        <p class="text-gray-400">Fostering teamwork across disciplines to achieve engineering excellence.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-xl card-hover metallic-border">
+                        <div class="text-yellow-400 mb-4">
+                            <i data-feather="award" class="w-10 h-10"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Excellence</h4>
+                        <p class="text-gray-400">Striving for the highest standards in all our projects and competitions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Works Section -->
+    <section id="works" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-extrabold text-white sm:text-4xl section-title">
+                    <span class="club-primary">Works</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-400 mx-auto">
+                    Our innovative engineering solutions and work
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 2 -->
+                <div class="bg-gray-800 rounded-xl p-6 card-hover metallic-border" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-green-900 flex items-center justify-center mr-4">
+                            <i data-feather="wind" class="w-8 h-8 text-green-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">SAE Baja</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Designed and built an off-road vehicle for the SAE Baja competition, featuring a custom roll cage, suspension system, and lightweight chassis to tackle rugged terrain.
+                    </p>
+                    <div class="flex space-x-2">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="external-link"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project Card 3 -->
+                <div class="bg-gray-800 rounded-xl p-6 card-hover metallic-border" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-purple-900 flex items-center justify-center mr-4">
+                            <i data-feather="settings" class="w-8 h-8 text-purple-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Go-Kart</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Designed and built a high-performance Go-Kart for racing competitions with custom suspension and powertrain.
+                    </p>
+                    <div class="flex space-x-2">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="external-link"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="bg-gray-800 rounded-xl p-6 card-hover metallic-border" data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-red-900 flex items-center justify-center mr-4">
+                            <i data-feather="battery-charging" class="w-8 h-8 text-red-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Effi-Cycle</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Designed and built an energy-efficient hybrid human-electric vehicle for the SAE Effi-Cycle competition, featuring innovative power management and lightweight design.
+                    </p>
+                    <div class="flex space-x-2">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="external-link"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 5 -->
+                <div class="bg-gray-800 rounded-xl p-6 card-hover metallic-border" data-aos="fade-up" data-aos-delay="500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-yellow-900 flex items-center justify-center mr-4">
+                            <i data-feather="navigation" class="w-8 h-8 text-yellow-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Solar Vehicle</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Designed and built an energy-efficient solar-powered vehicle with advanced photovoltaic technology and lightweight composite materials.
+                    </p>
+                    <div class="flex space-x-2">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="external-link"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 6 -->
+                <div class="bg-gray-800 rounded-xl p-6 card-hover metallic-border" data-aos="fade-up" data-aos-delay="600">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-900 flex items-center justify-center mr-4">
+                            <i data-feather="activity" class="w-8 h-8 text-blue-400"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Quad-Bike</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Designed and built a four-wheel all-terrain vehicle with independent suspension and robust frame design for off-road performance.
+                    </p>
+                    <div class="flex space-x-2">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="external-link"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center" data-aos="fade-up">
+                <h3 class="text-2xl font-bold text-white mb-6">Our Project Highlights</h3>
+                <div class="max-w-4xl mx-auto">
+                    <div class="bg-gray-800 p-8 rounded-xl relative">
+                        <div class="absolute top-0 left-0 text-6xl text-gray-700 opacity-20">"</div>
+                        <p class="text-gray-300 italic text-lg mb-6">
+                            "Our projects push the boundaries of engineering innovation, combining theoretical knowledge with practical application. Each project is a collaborative effort that challenges our members to solve real-world problems."
+                        </p>
+                        <div class="flex items-center justify-center">
+                            <div class="w-12 h-12 rounded-full bg-blue-900 flex items-center justify-center mr-4">
+                                <i data-feather="award" class="w-6 h-6 text-blue-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium">Project Team</h4>
+                                <p class="text-gray-400 text-sm">SAE SNIST Technical Team</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-extrabold text-white sm:text-4xl section-title">
+                    Support <span class="club-primary">Our Mission</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-400 mx-auto">
+                    Your contribution helps us build the engineers of tomorrow
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold text-white">Why Support SAE SNIST?</h3>
+                    <p class="text-gray-400">
+                        Your support enables us to provide cutting-edge resources, participate in national competitions, and organize workshops that bridge the gap between academia and industry.
+                    </p>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span>Sponsor student projects and competition teams</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span>Fund workshop equipment and learning materials</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span>Support our annual Mechprix event</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-400 mr-2 mt-1 flex-shrink-0"></i>
+                            <span>Mentor students and share industry expertise</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gray-900 p-8 rounded-xl" data-aos="fade-left">
+                    <h3 class="text-xl font-bold text-white mb-6 text-center">Fund Our Mission</h3>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-white p-4 rounded-lg mb-6 hovered-element">
+                            <img src="https://huggingface.co/spaces/Sreenidhi12/sae-india-snist/resolve/main/images/WhatsApp Image 2025-09-12 at 6.52.39 PM.jpeg" alt="QR Code" class="w-48 h-48">
+                        </div>
+                        <div class="w-full max-w-md">
+                            <div class="text-center">
+                                <p class="text-gray-400 text-sm mb-4">Scan the QR code or use the UPI ID below</p>
+                                <div class="bg-gray-800 p-3 rounded-lg mb-4">
+                                    <p class="text-white font-medium">UPI ID: 8374534488@fam</p>
+                                </div>
+                                <p class="text-gray-400 text-xs">All funds go directly to supporting student projects and activities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img class="h-12 mb-4 hovered-element" src="https://huggingface.co/spaces/Sreenidhi12/sae-india-snist/resolve/main/images/mechanizers_20250912_194730_0000.png" alt="SAE INDIA SNIST Logo">
+                    <p class="text-gray-400 text-sm">
+                        Innovating Engineering Together. The official collegiate club of SAE INDIA at SNIST.
+                    </p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="https://www.instagram.com/mechanizersautocorp_mac?igsh=MTFtZm1leHl2eHNwdA==" target="_blank" class="text-gray-400 hover:text-pink-500 transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/@mechanizersautocorp_mac1144?feature=shared" target="_blank" class="text-gray-400 hover:text-red-500 transition">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition flex items-center"><i data-feather="chevron-right" class="mr-2 w-4 h-4"></i> Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition flex items-center"><i data-feather="chevron-right" class="mr-2 w-4 h-4"></i> About</a></li>
+                        <li><a href="#works" class="text-gray-400 hover:text-white transition flex items-center"><i data-feather="chevron-right" class="mr-2 w-4 h-4"></i> Works</a></li>
+                        <li><a href="#support" class="text-gray-400 hover:text-white transition flex items-center"><i data-feather="chevron-right" class="mr-2 w-4 h-4"></i> Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">Contact</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-gray-400">
+                            <i data-feather="mail" class="mr-2 mt-1 flex-shrink-0"></i>
+                            saesnist2009@gmail.com
+                        </li>
+                        <li class="flex items-start text-gray-400">
+                            <i data-feather="map-pin" class="mr-2 mt-1 flex-shrink-0"></i>
+                            Sreenidhi Institute of Science & Technology<br>
+                            Yamnampet, Ghatkesar<br>
+                            Hyderabad, Telangana 501301
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-white mb-4">Our Partners</h3>
+                    <div class="bg-gray-800 p-4 rounded-lg hovered-element">
+                        <img src="https://huggingface.co/spaces/imkvu53546/sae-snist-india/resolve/main/images/IMG-20230728-WA0000_20250912_194741_0000.jpg" alt="Partner Logo" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm">
+                    &copy; 2023 SAE INDIA SNIST Collegiate Club. All rights reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-500 hover:text-gray-300 text-sm">Privacy Policy</a>
+                    <a href="#" class="text-gray-500 hover:text-gray-300 text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize animations and effects
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+        
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = this.querySelector('i');
+            
+            menu.classList.toggle('hidden');
+            
+            if (menu.classList.contains('hidden')) {
+                feather.replace();
+            } else {
+                icon.setAttribute('data-feather', 'x');
+                feather.replace();
+            }
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+                document.querySelector('#mobile-menu-button i').setAttribute('data-feather', 'menu');
+                feather.replace();
+            });
+        });
+        
+        // Highlight navigation on scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav a');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (window.scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('text-white', 'bg-gray-900');
+                link.classList.add('text-gray-300');
+                
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-white', 'bg-gray-900');
+                    link.classList.remove('text-gray-300');
+                } else if (link.getAttribute('href') === '#' && current === '') {
+                    link.classList.add('text-white', 'bg-gray-900');
+                    link.classList.remove('text-gray-300');
+                }
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Vanta.js globe background
+        VANTA.GLOBE({
+            el: "#vanta-globe",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: "#3b82f6",
+            backgroundColor: "#0a0a0a",
+            size: 0.8,
+            zoom: 0.8
+        });
+        
+        // Add shadow to navbar on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 10) {
+                nav.classList.add('shadow-xl');
+            } else {
+                nav.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+</body>
+</html>
+replace it
